@@ -18,7 +18,7 @@ Content with the sucessful update, I then started the process of installing dock
 To check the sucessful download of docker I used the command "ls" to list the directories and check docker was there.
 
 To add myself as a user for docker 
-  < sudo usermod -aG docker $USER >
+  "sudo usermod -aG docker $USER"
 
 In order to check that docker was runnig I exited out of the Pi, then signed back in, so I could run. 
   <groups>
