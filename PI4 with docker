@@ -1,4 +1,8 @@
 # Home-Lab
 
+I will be creating a home-lab/home server with the use of a Pi 4b. This will be using the Pi OS Lite, having docker running, with proxmox to manage containers. 
 
-  
+Firstly I set up the Pi, establishing the correct model, OS I was going to use and enabling SSH, using the Raspberry Pi imager.
+Once that was complete, I opend up CMD and used SSH to enter the Pi. 
+  <ssh user:namingconvention>
+
