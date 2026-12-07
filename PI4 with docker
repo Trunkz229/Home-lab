@@ -33,6 +33,6 @@ Once happy with the IP address
 I then had to create a volume for the portainer data to be stored in
   <docker volume create portainer_data>
 
-This is to download and install portainer. The only addition is the container ID for portainer which it can be checked by running <docker ps>.
-  <docker run -d -p 8000:8000 -p 9443:9443 --namingconvantion --restart=always -v /var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:lts
+This is to download and install portainer. The only addition is the setup token for portainer which it can be checked by running <docker logs portainer>.
+  <docker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:lts>
 
