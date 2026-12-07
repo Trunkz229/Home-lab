@@ -6,3 +6,22 @@ Firstly I set up the Pi, establishing the correct model, OS I was going to use a
 Once that was complete, I opend up CMD and used SSH to enter the Pi. 
   <ssh user@namingconvention>
 
+Once in the Pi, I then put updated and upgraded the OS by using 
+  <sudo apt update && upgrade>
+
+Furthermore I made sure curl was on the Pi by running
+  <sudo apt install curl>
+
+Content with the sucessful update, I then started the process of installing docker.
+  <curl -sSL https://get.docker.com | sh>
+
+To check the sucessful download of docker I used the command "ls" to list the directories and check docker was there.
+
+To add myself as a user for docker 
+  < sudo usermod -aG docker $USER >
+
+In order to check that docker was runnig I exited out of the Pi, then signed back in, so I could run. 
+  <groups>
+In which I was able to see that I was appart of the docker group.
+
+
