@@ -18,10 +18,21 @@ Content with the sucessful update, I then started the process of installing dock
 To check the sucessful download of docker I used the command "ls" to list the directories and check docker was there.
 
 To add myself as a user for docker 
-  <"sudo usermod -aG docker $USER">
+  <sudo usermod -aG docker $USER>
 
-In order to check that docker was runnig I exited out of the Pi, then signed back in, so I could run. 
+In order to check that docker was running I exited out of the Pi, then signed back in, so I could run. 
   <groups>
 In which I was able to see that I was appart of the docker group.
 
+To make the use of docker more streamline I opted to use portainer for its GUI. To enable the access of portainer, I needed the IP of my Pi in which I used
+  <hostname -I>
+
+Once happy with the IP address
+  <dokcer pull portainer/portainer-ce:latest>
+
+I then had to create a volume for the portainer data to be stored in
+  <docker volume create portainer_data>
+
+This is to download and install portainer. The only addition is the container ID for portainer which it can be checked by running <docker ps>.
+  <docker run -d -p 8000:8000 -p 9443:9443 --namingconvantion --restart=always -v /var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:lts
 
